@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SoluBase builds SellerBase, a sales analytics service for Naver SmartStore and Coupang sellers. Track product rankings, analyze competitor stores, and compare keyword competition.">
+  <meta name="author" content="SoluBase Co., Ltd.">
+  <meta name="keywords" content="SoluBase, SellerBase, SmartStore rank tracking, Naver Shopping ranking, Coupang rank tracking, keyword analysis, seller analytics tool">
+  <meta property="og:url" content="https://www.solubase.net/en/">
+  <meta property="og:title" content="SoluBase Co., Ltd.">
+  <meta property="og:description" content="A product ranking and keyword analysis tool for Naver SmartStore sellers. See your search rankings and competition at a glance, and find the keywords that sell.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://www.sellerbase.co.kr/_content/SellerBase101.Shared/images/sellerbase_og_kakaotalk_v3.png">
+  <meta property="og:site_name" content="SoluBase Co., Ltd.">
+  <link rel="alternate" hreflang="ko" href="https://www.solubase.net/">
+  <link rel="alternate" hreflang="en" href="https://www.solubase.net/en/">
+  <link rel="alternate" hreflang="x-default" href="https://www.solubase.net/">
+  <title>SoluBase Co., Ltd. | The Company Behind SellerBase</title>
+  <link rel="shortcut icon" href="../assets/img/favicon.png">
+  <link rel="stylesheet" href="../assets/css/plugins.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <style>
+    body, h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6, .btn, .nav-link, .dropdown-item, .lead {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    }
+    /* Text logo */
+    .brand-logo { display: inline-flex; align-items: center; gap: .55rem; text-decoration: none; line-height: 1; }
+    .brand-logo .brand-mark { width: 34px; height: 34px; border-radius: 9px; flex: none;
+      background: linear-gradient(135deg, #1b2b4b 0%, #2bb6d6 100%); display: inline-flex; align-items: center; justify-content: center; }
+    .brand-logo .brand-s { color: #fff; font-size: 1.25rem; font-weight: 800; line-height: 1; letter-spacing: -0.02em; }
+    .brand-logo .brand-name { display: flex; flex-direction: column; gap: 3px; }
+    .brand-logo .brand-ko { font-size: 1.2rem; font-weight: 800; letter-spacing: -0.02em; color: #1b2b4b; }
+    .brand-logo .brand-en { font-size: .6rem; font-weight: 700; letter-spacing: .22em; color: #2bb6d6; }
+    .brand-logo .brand-word { font-size: 1.4rem; letter-spacing: -0.01em; }
+    .brand-logo.brand-light .brand-ko { color: #fff; }
+    .brand-logo.brand-light .brand-en { color: #8fdcec; }
+    .navbar .logo-light { display: none !important; }
+    .navbar.navbar-dark .logo-light { display: inline-flex !important; }
+    .navbar.navbar-dark .logo-dark { display: none !important; }
+    /* Language switch */
+    .lang-switch { font-size: .8rem; font-weight: 600; text-decoration: none; opacity: .8; }
+    .lang-switch:hover { opacity: 1; }
+  </style>
+</head>
+
+<body>
+    <div class="content-wrapper">
+        <header class="wrapper bg-soft-primary">
+            <nav class="navbar navbar-expand-lg center-nav transparent navbar-light">
+                <div class="container flex-lg-row flex-nowrap align-items-center">
+                    <div class="navbar-brand w-100">
+                        <a href="./index.html">
+                            <span class="brand-logo" role="img" aria-label="SoluBase Co., Ltd."><span class="brand-mark"><span class="brand-s">S</span></span><span class="brand-name"><span class="brand-ko brand-word">SoluBase</span></span></span>
+                        </a>
+                    </div>
+                    <div class="navbar-collapse offcanvas offcanvas-nav offcanvas-start">
+                        <div class="offcanvas-header d-lg-none">
+                            <h3 class="text-white fs-30 mb-0">SoluBase</h3>
+                            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body ms-lg-auto d-flex flex-column h-100">
+                            <ul class="navbar-nav">
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Company</a>
+                                    <ul class="dropdown-menu">
+                                        <li class="nav-item"><a class="dropdown-item" href="./about.html">Overview</a></li>
+                                        <li class="nav-item"><a class="dropdown-item" href="./about.html#ceo">CEO Message</a></li>
+                                        <li class="nav-item"><a class="dropdown-item" href="./about.html#history">History</a></li>
+                                        <li class="nav-item"><a class="dropdown-item" href="./contact.html#map">Location</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Service</a>
+                                    <ul class="dropdown-menu">
+                                        <li class="nav-item"><a class="dropdown-item" href="./service.html">About SellerBase</a></li>
+                                        <li class="nav-item"><a class="dropdown-item" href="./service.html#how">How It Works</a></li>
+                                        <li class="nav-item"><a class="dropdown-item" href="./service.html#use-cases">Who It's For</a></li>
+                                        <li class="nav-item"><a class="dropdown-item" href="./service.html#partnership">Partnerships</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item"><a class="nav-link" href="./news.html">Newsroom</a></li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Support</a>
+                                    <ul class="dropdown-menu">
+                                        <li class="nav-item"><a class="dropdown-item" href="./contact.html#faq">FAQ</a></li>
+                                        <li class="nav-item"><a class="dropdown-item" href="./contact.html#form">Contact Us</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item d-lg-none"><a class="nav-link" href="../index.html" hreflang="ko" lang="ko">한국어</a></li>
+                            </ul>
+                            <!-- /.navbar-nav -->
+                            <div class="offcanvas-footer d-lg-none">
+                                <div>
+                                    <a href="mailto:solubase@kakao.com" class="link-inverse">solubase@kakao.com</a>
+                                    <!--<br /> [Main phone number]-->
+                                </div>
+                            </div>
+                            <!-- /.offcanvas-footer -->
+                        </div>
+                        <!-- /.offcanvas-body -->
+                    </div>
+                    <!-- /.navbar-collapse -->
+                    <div class="navbar-other w-100 d-flex ms-auto">
+                        <ul class="navbar-nav flex-row align-items-center ms-auto">
+                            <li class="nav-item d-none d-lg-block me-3">
+                                <a href="../index.html" class="lang-switch link-dark" hreflang="ko" lang="ko">한국어</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="https://www.sellerbase.co.kr" target="_blank" rel="noopener" class="btn btn-sm btn-primary rounded text-nowrap">Try SellerBase</a>
+                            </li>
+                            <li class="nav-item d-lg-none">
+                                <button class="hamburger offcanvas-nav-btn" aria-label="Menu"><span></span></button>
+                            </li>
+                        </ul>
+                        <!-- /.navbar-nav -->
+                    </div>
+                    <!-- /.navbar-other -->
+                </div>
+                <!-- /.container -->
+            </nav>
+            <!-- /.navbar -->
+        </header>
+        <!-- /header -->
+
+    <!-- 1. Hero -->
+    <section class="wrapper bg-soft-primary">
+      <div class="container pt-10 pb-15 pt-md-14 pb-md-20 text-center">
+        <div class="row">
+          <div class="col-md-10 col-lg-8 col-xl-8 col-xxl-6 mx-auto mb-13" data-cues="slideInDown" data-group="page-title">
+            <h1 class="display-1 mb-4">Turning sellers' instincts into data</h1>
+            <p class="lead fs-lg px-xl-12 px-xxl-6 mb-7">We are SoluBase, the team behind SellerBase — a sales analytics service for Naver SmartStore and Coupang sellers.</p>
+            <div class="d-flex justify-content-center flex-wrap gap-2" data-cues="slideInDown" data-group="page-title-buttons" data-delay="600">
+              <span><a href="https://www.sellerbase.co.kr" target="_blank" rel="noopener" class="btn btn-primary rounded mx-1">Start SellerBase for Free</a></span>
+              <span><a href="./about.html" class="btn btn-outline-primary rounded mx-1">About Us</a></span>
+            </div>
+          </div>
+          <!-- /column -->
+        </div>
+        <!-- /.row -->
+      </div>
+      <!-- /.container -->
+    </section>
+    <!-- /section -->
+
+    <!-- 2-4. Features -->
+    <section class="wrapper bg-light">
+      <div class="container pb-14 pb-md-16 mb-lg-21 mb-xl-23">
+          <div class="row gx-0 mb-16 mb-mb-20">
+              <div class="col-9 col-sm-10 col-lg-9 mx-auto mt-n15 mt-md-n20" data-cues data-group="images" data-delay="1500">
+                  <img class="img-fluid mx-auto rounded shadow-lg" data-cue="slideInUp" src="../assets/img/main/sa1.png" alt="" />
+                  <img class="position-absolute rounded shadow-lg" data-cue="slideInRight" src="../assets/img/main/sa2.png" style="top: 20%; right:-10%; max-width:70%; height: auto;" alt="" />
+                  <img class="position-absolute rounded shadow-lg" data-cue="slideInLeft" src="../assets/img/main/sa3.png" style="top: 10%; left:-10%; max-width:30%; height: auto;" alt="" />
+                  <img class="position-absolute rounded shadow-lg" data-cue="slideInLeft" src="../assets/img/main/sa4.png" style="bottom: 10%; left:-13%; max-width:70%; height: auto;" alt="" />
+              </div>
+              <!-- /column -->
+          </div>
+        <!-- /.row -->
+
+        <!-- 2. Rank tracking -->
+        <div class="row gx-lg-8 gx-xl-12 gy-10 align-items-center mb-14 mb-md-18">
+            <div class="col-lg-6 position-relative">
+                <div class="shape rounded bg-pale-red rellax d-block" data-rellax-speed="0" style="top: 50%; left: 50%; width: 50%; height: 60%; transform: translate(-50%,-50%);z-index:0"></div>
+                <img class="img-fluid rounded shadow-lg mb-5" data-cue="fadeIn" data-delay="300" src="../assets/img/main/sa5.png" alt="Keyword rank tracking screen" />
+            </div>
+          <!--/column -->
+          <div class="col-lg-6">
+            <h3 class="display-4 mb-5">No more searching for your own products every day</h3>
+            <p class="mb-5">SellerBase automatically records your Naver Shopping rank for each keyword, along with your rank inside price-comparison groups, and shows how much you moved up or down since yesterday. You can also check whether you appear on the first page of Coupang search.</p>
+            <div class="row gy-3">
+              <div class="col-xl-6">
+                <ul class="icon-list bullet-bg bullet-soft-red mb-0">
+                  <li><span><i class="uil uil-check"></i></span><span>Naver Shopping rank tracking by keyword</span></li>
+                  <li class="mt-3"><span><i class="uil uil-check"></i></span><span>Price-comparison group rank tracking</span></li>
+                </ul>
+              </div>
+              <!--/column -->
+              <div class="col-xl-6">
+                <ul class="icon-list bullet-bg bullet-soft-red mb-0">
+                  <li><span><i class="uil uil-check"></i></span><span>Daily rank history charts</span></li>
+                  <li class="mt-3"><span><i class="uil uil-check"></i></span><span>Coupang first-page visibility check</span></li>
+                </ul>
+              </div>
+              <!--/column -->
+            </div>
+            <!--/.row -->
+          </div>
+          <!--/column -->
+        </div>
+        <!--/.row -->
+
+        <!-- 3. Competitor store analysis -->
+        <div class="row gx-lg-8 gx-xl-12 gy-10 align-items-center mb-14 mb-md-18">
+            <div class="col-lg-6 position-relative order-lg-2">
+                <div class="shape rounded bg-pale-green rellax d-block" data-rellax-speed="0" style="top: 50%; left: 50%; width: 50%; height: 60%; transform: translate(-50%,-50%);z-index:0"></div>
+                <img class="img-fluid rounded shadow-lg my-5 d-flex ms-auto" data-cue="fadeIn" data-delay="300" src="../assets/img/main/sa6.png" alt="Competitor store best sellers" />
+            </div>
+          <!--/column -->
+          <div class="col-lg-6">
+            <h3 class="display-4 mb-5">See what your competitors sell best</h3>
+            <p class="mb-5">Add any SmartStore you want to watch, and SellerBase analyzes its best sellers and product mix by category on a single screen. Keep an eye on how your competitors' key products change over time.</p>
+            <div class="row gy-3">
+              <div class="col-xl-6">
+                <ul class="icon-list bullet-bg bullet-soft-green mb-0">
+                  <li><span><i class="uil uil-check"></i></span><span>Real-time, daily, weekly and monthly best sellers</span></li>
+                  <li class="mt-3"><span><i class="uil uil-check"></i></span><span>Product mix by category</span></li>
+                </ul>
+              </div>
+              <!--/column -->
+              <div class="col-xl-6">
+                <ul class="icon-list bullet-bg bullet-soft-green mb-0">
+                  <li><span><i class="uil uil-check"></i></span><span>Product change history</span></li>
+                  <li class="mt-3"><span><i class="uil uil-check"></i></span><span>Watchlist of stores</span></li>
+                </ul>
+              </div>
+              <!--/column -->
+            </div>
+            <!--/.row -->
+          </div>
+          <!--/column -->
+        </div>
+        <!--/.row -->
+
+        <!-- 4. Keyword analysis -->
+        <div class="row gx-lg-8 gx-xl-12 gy-10 align-items-center">
+            <div class="col-lg-6 position-relative">
+                <div class="shape rounded bg-pale-yellow rellax d-block" data-rellax-speed="0" style="top: 50%; left: 50%; width: 50%; height: 60%; transform: translate(-50%,-50%);z-index:0"></div>
+                <img class="img-fluid rounded shadow-lg d-flex ms-auto" data-cue="fadeIn" data-delay="300" src="../assets/img/main/sa7.png" alt="Related keywords screen" />
+                <img class="img-fluid rounded shadow-lg d-flex ms-auto" data-cue="fadeIn" data-delay="300" src="../assets/img/main/sa8.png" alt="Related keywords screen" />
+                <img class="img-fluid rounded shadow-lg d-flex ms-auto" data-cue="fadeIn" data-delay="300" src="../assets/img/main/sa9.png" alt="Related keywords screen" />
+            </div>
+          <!--/column -->
+          <div class="col-lg-6">
+            <h3 class="display-4 mb-5">Pick less competitive keywords by the numbers</h3>
+            <p class="mb-5">See related keywords side by side with the number of Naver Shopping listings for each, so you can compare competition at a glance. Manage your Naver Blog and SmartPlace rankings in the same place.</p>
+            <div class="row gy-3">
+              <div class="col-xl-6">
+                <ul class="icon-list bullet-bg bullet-soft-yellow mb-0">
+                  <li><span><i class="uil uil-check"></i></span><span>Related keyword lookup</span></li>
+                  <li class="mt-3"><span><i class="uil uil-check"></i></span><span>Listings per keyword (competition level)</span></li>
+                </ul>
+              </div>
+              <!--/column -->
+              <div class="col-xl-6">
+                <ul class="icon-list bullet-bg bullet-soft-yellow mb-0">
+                  <li><span><i class="uil uil-check"></i></span><span>Naver Blog search rankings</span></li>
+                  <li class="mt-3"><span><i class="uil uil-check"></i></span><span>SmartPlace rankings</span></li>
+                </ul>
+              </div>
+              <!--/column -->
+            </div>
+            <!--/.row -->
+          </div>
+          <!--/column -->
+        </div>
+        <!--/.row -->
+      </div>
+      <!-- /.container -->
+    </section>
+    <!-- /section -->
+
+    <!-- 5. Platforms -->
+    <section class="wrapper bg-soft-primary">
+      <div class="container py-14 pt-md-16 pt-lg-0 pb-md-16">
+        <div class="row text-center" data-cue="slideInUp">
+          <div class="col-lg-10 mx-auto">
+            <div class="mt-lg-n20 mt-xl-n22 position-relative">
+              <div class="shape bg-dot red rellax w-16 h-18" data-rellax-speed="1" style="top: 1rem; left: -3.9rem;"></div>
+              <div class="shape rounded-circle bg-line primary rellax w-18 h-18" data-rellax-speed="1" style="bottom: 2rem; right: -3rem;"></div>
+              <figure class="rounded shadow-lg mb-0"><img src="../assets/img/photos/movie.jpg" alt="SellerBase on web, app and Chrome extension" /></figure>
+            </div>
+          </div>
+          <!--/column -->
+        </div>
+        <!--/.row -->
+        <div class="row text-center mt-12">
+          <div class="col-lg-9 mx-auto">
+            <h3 class="display-4 mb-0 text-center px-xl-10 px-xxl-15">Web, app or Chrome extension — SellerBase goes where you go</h3>
+            <div class="row gx-lg-8 gx-xl-12 process-wrapper text-center mt-9" data-cues="slideInUp" data-group="process">
+              <div class="col-md-4"> <img src="../assets/img/icons/lineal/shield.svg" class="svg-inject icon-svg icon-svg-md text-red mb-3" alt="" />
+                <h4 class="mb-1">1. Web</h4>
+                <p>Visit <a href="https://www.sellerbase.co.kr" target="_blank" rel="noopener">www.sellerbase.co.kr</a> and start analyzing right away.</p>
+              </div>
+              <!--/column -->
+              <div class="col-md-4"> <img src="../assets/img/icons/lineal/savings.svg" class="svg-inject icon-svg icon-svg-md text-green mb-3" alt="" />
+                <h4 class="mb-1">2. Android App</h4>
+                <p>Install SellerBase from Google Play and check your rankings on the go.</p>
+              </div>
+              <!--/column -->
+              <div class="col-md-4"> <img src="../assets/img/icons/lineal/loading.svg" class="svg-inject icon-svg icon-svg-md text-yellow mb-3" alt="" />
+                <h4 class="mb-1">3. Chrome Extension</h4>
+                <p>Use SellerBase Tools from the Chrome Web Store to analyze while you browse Naver Shopping.</p>
+              </div>
+              <!--/column -->
+            </div>
+            <!--/.row -->
+          </div>
+          <!-- /column -->
+        </div>
+        <!-- /.row -->
+      </div>
+      <!-- /.container -->
+    </section>
+    <!-- /section -->
+
+    <!-- 6. SellerBase in numbers -->
+    <section class="wrapper bg-light">
+      <div class="container py-14 py-md-17">
+        <div class="row gx-lg-8 gx-xl-12 gy-6 align-items-center">
+            <div class="col-lg-7 position-relative">
+                <div class="shape bg-dot primary rellax w-18 h-18" data-rellax-speed="1" style="top: 0; left: -1.4rem; z-index: 0;"></div>
+                <figure class="rounded mt-md-10 position-relative"><img src="../assets/img/main/g5.png" alt="SellerBase analytics screen"></figure>
+            </div>
+          <!--/column -->
+          <div class="col-lg-5 mt-5">
+            <h3 class="display-4 mb-5">SellerBase in numbers</h3>
+            <p class="mb-6">We bring scattered sales data together in one place so sellers can decide with numbers, not gut feeling.</p>
+            <div class="row gy-6 text-center">
+              <div class="col-4">
+                <h3 class="counter mb-1">2</h3>
+                <p class="mb-0">Marketplaces<br />(Naver, Coupang)</p>
+              </div>
+              <div class="col-4">
+                <h3 class="counter mb-1">7</h3>
+                <p class="mb-0">Analytics features</p>
+              </div>
+              <div class="col-4">
+                <h3 class="counter mb-1">3</h3>
+                <p class="mb-0">Platforms<br />(Web, App, Extension)</p>
+              </div>
+            </div>
+            <!--/.row -->
+          </div>
+          <!--/column -->
+        </div>
+        <!--/.row -->
+      </div>
+      <!-- /.container -->
+    </section>
+    <!-- /section -->
+
+    <!-- 8. Latest news -->
+    <section class="wrapper bg-soft-primary">
+      <div class="container pt-14 pb-18 pt-md-17 pb-md-22 text-center">
+        <div class="row">
+          <div class="col-lg-10 col-xl-9 col-xxl-8 mx-auto">
+            <h3 class="display-4 mb-15 mb-md-6 px-lg-10">Latest from SoluBase</h3>
+          </div>
+          <!--/column -->
+        </div>
+        <!--/.row -->
+      </div>
+      <!-- /.container -->
+    </section>
+    <!-- /section -->
+    <section class="wrapper bg-light">
+      <div class="container py-14 py-md-16">
+        <div class="position-relative mt-n22 mt-md-n24">
+          <div class="shape bg-dot primary rellax w-16 h-18" data-rellax-speed="1" style="top: 2rem; right: -2.4rem;"></div>
+          <div class="shape rounded-circle bg-line red rellax w-18 h-18 d-none d-lg-block" data-rellax-speed="1" style="bottom: 0.5rem; left: -2.5rem;"></div>
+          <div class="row gy-6">
+            <div class="col-md-6 col-lg-4">
+              <div class="card shadow-lg h-100">
+                <div class="card-body">
+                  <span class="badge bg-pale-primary text-primary rounded-pill mb-3">Update</span>
+                  <h4 class="card-title"><a href="./news.html?type=updates" class="link-dark">Coupang rank tracking added</a></h4>
+                  <p class="mb-0">See where your products rank on the first page of Coupang search results.</p>
+                </div>
+              </div>
+            </div>
+            <!--/column -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card shadow-lg h-100">
+                <div class="card-body">
+                  <span class="badge bg-pale-primary text-primary rounded-pill mb-3">Launch</span>
+                  <h4 class="card-title"><a href="./news.html?type=notice" class="link-dark">SellerBase Tools Chrome extension launched</a></h4>
+                  <p class="mb-0">A Chrome extension that analyzes rankings and products while you browse Naver Shopping.</p>
+                </div>
+              </div>
+            </div>
+            <!--/column -->
+            <div class="col-md-6 offset-md-3 col-lg-4 offset-lg-0">
+              <div class="card shadow-lg h-100">
+                <div class="card-body">
+                  <span class="badge bg-pale-primary text-primary rounded-pill mb-3">Launch</span>
+                  <h4 class="card-title"><a href="./news.html?type=notice" class="link-dark">SellerBase Android app launched</a></h4>
+                  <p class="mb-0">Download SellerBase from Google Play and check your rankings on the go.</p>
+                </div>
+              </div>
+            </div>
+            <!--/column -->
+          </div>
+          <!--/.row -->
+          <div class="text-center mt-10">
+            <a href="./news.html" class="btn btn-outline-primary rounded">See All News</a>
+          </div>
+        </div>
+      </div>
+      <!-- /.container -->
+    </section>
+    <!-- /section -->
+
+    <!-- 9. Bottom CTA -->
+    <section class="wrapper image-wrapper bg-auto no-overlay bg-image text-center bg-map" data-image-src="../assets/img/map.png">
+      <div class="container pt-0 pb-14 pt-md-18 pb-md-18">
+        <div class="row">
+          <div class="col-lg-10 col-xl-9 col-xxl-8 mx-auto">
+            <h3 class="display-4 mb-8 px-lg-12">Check your product rankings now — it's free</h3>
+          </div>
+          <!-- /column -->
+        </div>
+        <!-- /.row -->
+        <div class="d-flex justify-content-center flex-wrap gap-2" data-cues="slideInDown" data-group="join">
+          <span><a href="https://www.sellerbase.co.kr" target="_blank" rel="noopener" class="btn btn-primary rounded mx-1">Start SellerBase for Free</a></span>
+          <span><a href="./contact.html#form" class="btn btn-outline-primary rounded mx-1">Partnership Inquiry</a></span>
+        </div>
+      </div>
+      <!-- /.container -->
+    </section>
+    <!-- /section -->
+    </div>
+    <!-- /.content-wrapper -->
+    <footer class="bg-dark text-inverse mt-5 mt-md-16">
+        <div class="container py-13 py-md-15">
+            <div class="row gy-6 gy-lg-0">
+                <div class="col-md-4 col-lg-3">
+                    <div class="widget">
+                        <div class="mb-4"><span class="brand-logo brand-light" role="img" aria-label="SoluBase Co., Ltd."><span class="brand-mark"><span class="brand-s">S</span></span><span class="brand-name"><span class="brand-ko brand-word">SoluBase</span></span></span></div>
+                        <p class="mb-4">© 2026 SoluBase Co., Ltd. <br class="d-none d-lg-block" />All rights reserved.</p>
+                    </div>
+                    <!-- /.widget -->
+                </div>
+                <!-- /column -->
+                <div class="col-md-4 col-lg-3">
+                    <div class="widget">
+                        <h4 class="widget-title text-white mb-3">Contact</h4>
+                        <address class="pe-xl-15 pe-xxl-17">1108, Seoul Forest IT Castle, 130 Gwangnaru-ro, Seongdong-gu, Seoul, Republic of Korea</address>
+                        <a href="mailto:solubase@kakao.com">solubase@kakao.com</a><br /> <!--[Main phone number]-->
+                    </div>
+                    <!-- /.widget -->
+                </div>
+                <!-- /column -->
+                <div class="col-md-4 col-lg-3">
+                    <div class="widget">
+                        <h4 class="widget-title text-white mb-3">Quick Links</h4>
+                        <ul class="list-unstyled mb-0">
+                            <li><a href="./about.html">Company</a></li>
+                            <li><a href="https://www.sellerbase.co.kr" target="_blank" rel="noopener">SellerBase</a></li>
+                            <li><a href="./news.html">Newsroom</a></li>
+                            <li><a href="./privacy.html">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                    <!-- /.widget -->
+                </div>
+                <!-- /column -->
+                <div class="col-md-12 col-lg-3">
+                    <div class="widget">
+                        <h4 class="widget-title text-white mb-3">Business Information</h4>
+                        <p class="mb-0">
+                            Company: SoluBase Co., Ltd.<br />
+                            CEO: Jeyun Lee<br />
+                            Business Registration No.: 206-86-93630
+                        </p>
+                    </div>
+                    <!-- /.widget -->
+                </div>
+                <!-- /column -->
+            </div>
+            <!--/.row -->
+        </div>
+        <!-- /.container -->
+    </footer>
+    <div class="progress-wrap">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+    </div>
+    <script src="../assets/js/plugins.js"></script>
+    <script src="../assets/js/theme.js"></script>
+</body>
+
+</html>
